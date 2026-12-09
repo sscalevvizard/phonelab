@@ -1,0 +1,16 @@
+/* Closed perimeter surfaces replace the old parallel frame slices. */
+.phone .frame-stack,.phone .frame-slice,.phone .frame-button,.phone .frame-usb{display:none!important}
+.phone .solid-shell,.phone .solid-buttons,.phone .camera-solid-walls{position:absolute;inset:0;transform-style:preserve-3d;pointer-events:none;overflow:visible;isolation:auto}
+.phone .solid-wall{position:absolute;left:0;top:0;transform-origin:0 0;backface-visibility:visible;pointer-events:auto;border:0;border-radius:0;box-shadow:none;outline:0;will-change:auto}
+.phone .rear-solid{position:absolute;inset:0;transform:rotateY(180deg) translateZ(calc(var(--device-depth)/2));transform-style:preserve-3d;pointer-events:none;isolation:auto;overflow:visible}
+.phone .rear-solid-inner{position:absolute;inset:1px;transform-style:preserve-3d;overflow:visible;isolation:auto}
+.phone #rear-cameras{position:absolute;inset:0;transform-style:preserve-3d;overflow:visible;isolation:auto}
+.phone .rear-solid .camera-plate{transform:translateZ(var(--plate-depth));backface-visibility:hidden;pointer-events:auto;z-index:auto;box-shadow:inset 0 1px 1px #ffffff88,inset 0 -1px 1px #10291f55}
+.phone .rear-solid .rear-camera{transform:translate(-50%,-50%) translateZ(var(--lens-depth));backface-visibility:hidden;pointer-events:auto;z-index:auto;box-shadow:inset 0 0 0 1px #edf4e5aa,inset 0 0 0 2px #071c1555}
+.phone .rear-solid .rear-flash,.phone .rear-solid .rear-lidar{backface-visibility:hidden;pointer-events:auto;z-index:auto;box-shadow:inset 0 0 0 1px #869d8766}
+.phone.inside .rear-solid{display:none}
+.phone .solid-button{position:absolute;left:0;top:0;transform-origin:0 0;transform-style:preserve-3d;pointer-events:none;overflow:visible;isolation:auto}
+.phone .solid-button-cap{position:absolute;inset:0;backface-visibility:visible;box-shadow:inset 0 0 0 .6px #203c2b77;pointer-events:auto}
+.phone .solid-bottom-ports{position:absolute;left:0;top:0;display:flex;align-items:center;justify-content:center;gap:10px;backface-visibility:visible;pointer-events:none;transform-origin:0 0}
+.phone .solid-bottom-ports>span{width:29px;height:7px;border-radius:4px;background:#0b2118;box-shadow:0 0 0 1px #718675,inset 0 1px 1px #020d08}
+.phone .solid-bottom-ports>i{width:30px;height:3px;background:radial-gradient(circle,#1c3325 0 1px,transparent 1.4px) 0 0/6px 3px}
